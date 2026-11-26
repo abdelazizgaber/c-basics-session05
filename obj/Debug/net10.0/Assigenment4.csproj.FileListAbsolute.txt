@@ -1,0 +1,14 @@
+C:\C#-Asignments\Assigenment4\Assigenment4\bin\Debug\net10.0\Assigenment4.exe
+C:\C#-Asignments\Assigenment4\Assigenment4\bin\Debug\net10.0\Assigenment4.deps.json
+C:\C#-Asignments\Assigenment4\Assigenment4\bin\Debug\net10.0\Assigenment4.runtimeconfig.json
+C:\C#-Asignments\Assigenment4\Assigenment4\bin\Debug\net10.0\Assigenment4.dll
+C:\C#-Asignments\Assigenment4\Assigenment4\bin\Debug\net10.0\Assigenment4.pdb
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\Assigenment4.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\Assigenment4.AssemblyInfoInputs.cache
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\Assigenment4.AssemblyInfo.cs
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\Assigenment4.csproj.CoreCompileInputs.cache
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\Assigenment4.dll
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\refint\Assigenment4.dll
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\Assigenment4.pdb
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\Assigenment4.genruntimeconfig.cache
+C:\C#-Asignments\Assigenment4\Assigenment4\obj\Debug\net10.0\ref\Assigenment4.dll
